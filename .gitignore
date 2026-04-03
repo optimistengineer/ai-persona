@@ -1,0 +1,4 @@
+paul-graham-essays/
+__pycache__/
+*.pyc
+.DS_Store
