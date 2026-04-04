@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 import html2text
 
 BASE_URL = "https://www.paulgraham.com"
-OUTPUT_DIR = "/Users/dvjakhar/full-vibe-coding/ai-persona/paul-graham-essays"
+OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "paul-graham-essays")
 
 # All essay slugs scraped from the articles page
 ESSAYS = [
@@ -301,14 +301,15 @@ def extract_essay_text(html_content: str) -> str:
 def scrape_essay(title: str, slug: str) -> str:
     """Fetch and convert one essay to markdown."""
     url = f"{BASE_URL}/{slug}"
-    resp = requests.get(url, timeout=30)
+    headers = {"User-Agent": "pg-essay-scraper (https://github.com/optimistengineer/ai-persona)"}
+    resp = requests.get(url, headers=headers, timeout=30)
     resp.raise_for_status()
 
     body_md = extract_essay_text(resp.text)
 
     # Build final markdown
     md = f"# {title}\n\n"
-    md += f"*Paul Graham*\n\n"
+    md += "*Paul Graham*\n\n"
     md += f"*Source: [{url}]({url})*\n\n"
     md += "---\n\n"
     md += body_md
