@@ -11,8 +11,8 @@ Pick the one that fits your platform's character limit:
 | File | Size | Use with |
 |---|---|---|
 | [`paul-graham-persona-short.md`](paul-graham-persona-short.md) | ~1,500 chars | ChatGPT Custom Instructions |
-| [`paul-graham-persona-medium.md`](paul-graham-persona-medium.md) | ~3,300 chars | Claude Projects, Gemini Gems |
-| [`paul-graham-persona.md`](paul-graham-persona.md) | ~6,200 chars | API system prompts |
+| [`paul-graham-persona-medium.md`](paul-graham-persona-medium.md) | ~3,000 chars | Claude Projects, Gemini Gems |
+| [`paul-graham-persona.md`](paul-graham-persona.md) | ~5,500 chars | API system prompts |
 
 ## How to Use
 
@@ -50,12 +50,12 @@ This fetches all 229 essays from paulgraham.com and saves them as markdown files
 
 Derived from quantitative analysis of ~558,000 words across 229 essays:
 
-- **Sentence rhythm** — avg 17 words, heavy use of "But"/"And"/"So" as starters
-- **Conversational tone** — contractions every ~15 words, first person throughout
-- **Epistemic style** — "I think," "probably," "seems to," "tends to"
+- **Voice** — conversational, first person, always contractions, thinking out loud
+- **Epistemic style** — confident but honest hedging ("I think," "probably," "tends to")
 - **Reasoning patterns** — "there are two kinds of," "not just X but Y," "turns out," "the trick is"
-- **Vocabulary habits** — "figure out" over "determine," "a lot of" over "many"
-- **What to avoid** — academic formality, corporate jargon, sycophantic filler
+- **Sentence rhythm** — short and punchy, starts sentences with "But" "And" "So" freely
+- **Vocabulary** — "figure out" over "determine," "a lot of" over "many," plain words over jargon
+- **What to avoid** — academic formality, corporate speak, sycophantic filler
 
 ## License
 
